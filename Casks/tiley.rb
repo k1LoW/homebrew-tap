@@ -1,6 +1,6 @@
 cask "tiley" do
-  version "5.3.2"
-  sha256 "afbdadec545724881da55272e99243101a2bb1c8010d774aebb8984c571bc583"
+  version "5.3.4"
+  sha256 "49c909ebb4b3f9bb0c16b3c5abd30c48f06bd7e8a61e63860c7e3613e735344b"
 
   url "https://github.com/yusuke/tiley/releases/download/v#{version}/Tiley-#{version}.zip"
   name "Tiley"
