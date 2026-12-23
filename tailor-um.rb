@@ -1,26 +1,26 @@
 class TailorUm < Formula
-  version '0.4.0'
+  version '0.4.1'
   homepage 'https://github.com/k1LoW/tailor-um'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/k1LoW/tailor-um/releases/download/v0.4.0/tailor-um_v0.4.0_darwin_arm64.zip'
-      sha256 'bf1dee2e2fcacd76ccea25f195a103316ba3e25d8f4518e64120cd4edb3a9fa9'
+      url 'https://github.com/k1LoW/tailor-um/releases/download/v0.4.1/tailor-um_v0.4.1_darwin_arm64.zip'
+      sha256 '153471adc41686a48efd1f5f0f3f09c6a1d3fa7d7ee6c866904e127b9bd76d2a'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/k1LoW/tailor-um/releases/download/v0.4.0/tailor-um_v0.4.0_darwin_amd64.zip'
-      sha256 'b9c1e9572baac7c4081a9745ba04518a06ca525a0b7b49e189b375f691934df5'
+      url 'https://github.com/k1LoW/tailor-um/releases/download/v0.4.1/tailor-um_v0.4.1_darwin_amd64.zip'
+      sha256 '5190aab0cadb53fe6ec877ece5e804113cc1aa9b3ef6f4f33a9e3c899c409310'
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url 'https://github.com/k1LoW/tailor-um/releases/download/v0.4.0/tailor-um_v0.4.0_linux_arm64.tar.gz'
-      sha256 '0222ebd3e12ecdc74be16fc377d9511f9260d2c61fc5154f589e70a9915b363d'
+      url 'https://github.com/k1LoW/tailor-um/releases/download/v0.4.1/tailor-um_v0.4.1_linux_arm64.tar.gz'
+      sha256 '30183de1c58454055520e1af95568afb85be48fee84d6deff602b7f3653b9071'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/k1LoW/tailor-um/releases/download/v0.4.0/tailor-um_v0.4.0_linux_amd64.tar.gz'
-      sha256 '40c6faf68ae3c218382e677461b569cd3fc27fd09c665d380a1f62e72f7a314a'
+      url 'https://github.com/k1LoW/tailor-um/releases/download/v0.4.1/tailor-um_v0.4.1_linux_amd64.tar.gz'
+      sha256 '6f088cc4f84548dd0eca24eedc9d8d93eed6ae4b5843dd4e99614d1832951a8f'
     end
   end
 
