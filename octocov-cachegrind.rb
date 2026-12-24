@@ -1,27 +1,27 @@
 class OctocovCachegrind < Formula
   desc 'Generate octocov custom metrics JSON from the output of `valgrind --tool=cachegrind`.'
-  version '0.2.10'
+  version '0.2.11'
   homepage 'https://github.com/k1LoW/octocov-cachegrind'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/k1LoW/octocov-cachegrind/releases/download/v0.2.10/octocov-cachegrind_v0.2.10_darwin_arm64.zip'
-      sha256 '111b6f560cee072814c9000116bf343671cb6de405747cd6d91caa55ad7f08d8'
+      url 'https://github.com/k1LoW/octocov-cachegrind/releases/download/v0.2.11/octocov-cachegrind_v0.2.11_darwin_arm64.zip'
+      sha256 '9898bad4e98246ae3c910857178e552c2e240d3958d20d3fef13dde670ac3d94'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/k1LoW/octocov-cachegrind/releases/download/v0.2.10/octocov-cachegrind_v0.2.10_darwin_amd64.zip'
-      sha256 '6ec61d19f66745d736025adf9e7fdc2e141296e8289da5b453bdaed68f49a3cf'
+      url 'https://github.com/k1LoW/octocov-cachegrind/releases/download/v0.2.11/octocov-cachegrind_v0.2.11_darwin_amd64.zip'
+      sha256 '51008611e333f862c5da8de09e9c5958f20715fceaf045f980b0f3332134f845'
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url 'https://github.com/k1LoW/octocov-cachegrind/releases/download/v0.2.10/octocov-cachegrind_v0.2.10_linux_arm64.tar.gz'
-      sha256 '4dbb65cd06e125d157fa3e56592a3cb89db294448467fc8810e3d8b64f14b5eb'
+      url 'https://github.com/k1LoW/octocov-cachegrind/releases/download/v0.2.11/octocov-cachegrind_v0.2.11_linux_arm64.tar.gz'
+      sha256 '1a79819c13a999b6a3ef74e59f046b12f16205ec526f200228d5cdfd4187afaa'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/k1LoW/octocov-cachegrind/releases/download/v0.2.10/octocov-cachegrind_v0.2.10_linux_amd64.tar.gz'
-      sha256 '69356f2e26fade3e1ce24810c2e35c31b3ee81ffb844effafa6fd199ad5e20b2'
+      url 'https://github.com/k1LoW/octocov-cachegrind/releases/download/v0.2.11/octocov-cachegrind_v0.2.11_linux_amd64.tar.gz'
+      sha256 '897f639eb25b45ec897caa20ad5bb9bb2fca3d39b035de6b2f096b7b3759233a'
     end
   end
 
