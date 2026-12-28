@@ -4,7 +4,7 @@
 class Norman < Formula
   desc "Personal local butler for software errands, driven by a git ledger"
   homepage "https://github.com/k1LoW/norman"
-  version "0.7.0"
+  version "0.8.0"
   license "MIT"
 
   livecheck do
@@ -14,23 +14,23 @@ class Norman < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/k1LoW/norman/releases/download/v0.7.0/norman_v0.7.0_darwin_arm64.zip"
-      sha256 "c8ebf7695a3383920313e7c0be0f0b132424334d7faef600ef163b1341b3f122"
+      url "https://github.com/k1LoW/norman/releases/download/v0.8.0/norman_v0.8.0_darwin_arm64.zip"
+      sha256 "02d4399eb42e9d6f33cea2ee3d8e6ac7c9c107dc4cd8ff92f2cbc2ea72fd60d4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/k1LoW/norman/releases/download/v0.7.0/norman_v0.7.0_darwin_amd64.zip"
-      sha256 "093bfda02d78649596f5282499176799961f9fba8bf944b213080932c6979977"
+      url "https://github.com/k1LoW/norman/releases/download/v0.8.0/norman_v0.8.0_darwin_amd64.zip"
+      sha256 "aec45b36ede20a5a126ca14ddf89219b7da3fd23d99ce71b61d5e46fd084387f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/k1LoW/norman/releases/download/v0.7.0/norman_v0.7.0_linux_arm64.tar.gz"
-      sha256 "446a8beb02a66c16ff5ad4e6517c07fd9b27043f0104f8a4a5b1da11141625d2"
+      url "https://github.com/k1LoW/norman/releases/download/v0.8.0/norman_v0.8.0_linux_arm64.tar.gz"
+      sha256 "330a7bbcb7b59becaf210980a7a0c52562a6def3b38dfc79149758e7c386a122"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/k1LoW/norman/releases/download/v0.7.0/norman_v0.7.0_linux_amd64.tar.gz"
-      sha256 "f181a37aed5916f1d0feb63f9d1444e8639cc6bedc29d33309226d4e51cb4bb2"
+      url "https://github.com/k1LoW/norman/releases/download/v0.8.0/norman_v0.8.0_linux_amd64.tar.gz"
+      sha256 "480fd807b55b2da470e205e88cec59fb38cde29950145e4c658a1d57a35d645b"
     end
   end
 
